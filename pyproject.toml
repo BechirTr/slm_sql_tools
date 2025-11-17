@@ -1,0 +1,12 @@
+[project]
+name = ""
+version = "0.0.1"
+dependencies = [
+    "torch",
+    "transformers",
+    "datasets",
+    "requests",
+]
+
+[tool.uv]
+package = false
